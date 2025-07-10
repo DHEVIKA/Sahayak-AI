@@ -1,7 +1,8 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { BookOpen, Clock, Users, Download, Star } from "lucide-react";
+import { BookOpen, Clock, Users, Download, Star, Sparkles } from "lucide-react";
+import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
@@ -52,9 +53,15 @@ const LessonPlans = () => {
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">
             Lesson Plans
           </h1>
-          <p className="text-xl text-white/90 max-w-3xl mx-auto">
+          <p className="text-xl text-white/90 max-w-3xl mx-auto mb-8">
             Discover comprehensive, AI-generated lesson plans designed to enhance your teaching experience
           </p>
+          <Link to="/lesson-planner">
+            <Button variant="secondary" size="lg" className="bg-white text-primary hover:bg-white/90">
+              <Sparkles className="w-5 h-5 mr-2" />
+              Create New Lesson Plan
+            </Button>
+          </Link>
         </div>
       </section>
 
