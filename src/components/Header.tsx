@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Search, Menu } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const Header = () => {
   return (
@@ -19,9 +20,9 @@ const Header = () => {
             <a href="#features" className="text-muted-foreground hover:text-primary transition-colors">
               Features
             </a>
-            <a href="#lesson-plans" className="text-muted-foreground hover:text-primary transition-colors">
+            <Link to="/lesson-plans" className="text-muted-foreground hover:text-primary transition-colors">
               Lesson Plans
-            </a>
+            </Link>
             <a href="#languages" className="text-muted-foreground hover:text-primary transition-colors">
               Languages
             </a>
